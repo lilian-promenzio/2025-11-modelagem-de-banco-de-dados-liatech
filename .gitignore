@@ -1,0 +1,10 @@
+# Ignorar arquivos binários do SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignorar arquivos de journal/temporários do SQLite
+*.db-journal
+*.sql-journal
+*-wal
+*-shm
